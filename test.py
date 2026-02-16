@@ -25,5 +25,8 @@ def test_exp_and_var():
     assert isinstance(variance, float), "Error var_float"
     assert variance >= 0, f"Error neg_var"
 
-
     print("ok")
+
+if __name__ == "__main__":
+    test_initialization()
+    test_exp_and_var()
